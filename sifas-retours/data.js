@@ -37,10 +37,10 @@ window.V=[
  ["bc-repas-dessus","bc","provence","Repas vu du dessus",["b2v06r"],["BC-0832","BC-0852"]],
  ["bc-mer","bc","piscine","Salon face à la mer",["b2v05"],["BC-0766","BC-0734","BC-0811"]],
  ["bc-rooftop-urbain","bc","paris","Rooftop urbain",["b2v08","b2v09"],["BC-0766","BC-0814"]],
- ["mk-lac","mk","eau","Au bord du lac",["v20","v30r"],["MK-0751","MK-0816"]],
+ ["mk-lac","mk","eau","Au bord du lac",["v20r","v30r"],["MK-0751","MK-0816"]],
  ["mk-mur","mk","provence","Salon contre le mur en pierre",["v21r"],["MK-0730","MK-0751","MK-0819"]],
  ["mk-pergola","mk","provence","Repas sous la pergola",["b2v07"],["MK-0894","MK-0869-2"]],
- ["mk-cour","mk","paris","Dîner dans la cour",["v25","v26"],["MK-0894","MK-0869-2"]],
+ ["mk-cour","mk","paris","Dîner dans la cour",["v25","v26r"],["MK-0894","MK-0869-2"]],
  ["mk-toits","mk","paris","Salon sur les toits de Paris",["v27"],["MK-0730","MK-0751","MK-0819"]]
 ].map(([id,c,v,t,ver,p])=>({id,c,v,t,ver,p}));
 window.ISS=[["dim","Dimensions"],["real","Réalisme"],["decor","Décor"],["prod","Fidélité au meuble"]];
