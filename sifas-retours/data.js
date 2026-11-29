@@ -25,9 +25,9 @@ window.V=[
  ["ew-pelouse","ew","provence","Jardin provençal",["v04r","v07r"],["EW-0918","EW-0950"]],
  ["ew-dalle","ew","provence","Canapé sur la dalle",["v06r","v05r"],["EW-0918","EW-KONIC"]],
  ["ew-oliviers","ew","provence","Dalle parmi les oliviers",["v08r"],["EW-0918","EW-KONIC"]],
- ["ew-collines","ew","paysage","Fauteuils face aux collines",["v09r"],["EW-0950","EW-KONIC"]],
+ ["ew-collines","ew","paysage","Fauteuils face aux collines",["v09r","v09r2"],["EW-0950","EW-KONIC"]],
  ["ew-tomettes","ew","paysage","Terrasse en tomettes au couchant",["v10r"],["EW-0918","EW-0950","EW-KONIC"]],
- ["ew-montagnes","ew","paysage","Salon face aux montagnes",["b2v01","b2v02r"],["EW-0918","EW-0950","EW-KONIC"]],
+ ["ew-montagnes","ew","paysage","Salon face aux montagnes",["b2v01r","b2v02r"],["EW-0918","EW-0950","EW-KONIC"]],
  ["ew-canape2","ew","paysage","Canapé 2 places face aux montagnes",["b2v03r","b2v04r"],["EW-0976"]],
  ["bc-piscine","bc","piscine","Canapé au bord de la piscine",["v14r"],["BC-0766","BC-0811"]],
  ["bc-fleurs","bc","provence","Fauteuil dans les massifs",["v11r"],["BC-0734","BC-0814"]],
@@ -39,9 +39,9 @@ window.V=[
  ["bc-rooftop-urbain","bc","paris","Rooftop urbain",["b2v08r","b2v09"],["BC-0766","BC-0814"]],
  ["mk-lac","mk","eau","Au bord du lac",["v20r","v30r"],["MK-0751","MK-0816"]],
  ["mk-mur","mk","provence","Salon contre le mur en pierre",["v21r"],["MK-0730","MK-0751","MK-0819"]],
- ["mk-pergola","mk","provence","Repas sous la pergola",["b2v07"],["MK-0894","MK-0869-2"]],
+ ["mk-pergola","mk","provence","Repas sous la pergola",["b2v07r"],["MK-0894","MK-0869-2"]],
  ["mk-cour","mk","paris","Dîner dans la cour",["v25","v26r"],["MK-0894","MK-0869-2"]],
- ["mk-toits","mk","paris","Salon sur les toits de Paris",["v27"],["MK-0730","MK-0751","MK-0819"]]
+ ["mk-toits","mk","paris","Salon sur les toits de Paris",["v27r"],["MK-0730","MK-0751","MK-0819"]]
 ].map(([id,c,v,t,ver,p])=>({id,c,v,t,ver,p}));
 window.ISS=[["dim","Dimensions"],["real","Réalisme"],["decor","Décor"],["prod","Fidélité au meuble"]];
 window.LET="ABCDEFG";
