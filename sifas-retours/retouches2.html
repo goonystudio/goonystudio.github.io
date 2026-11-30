@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sifas, retouches du 30 novembre (2)</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3ee;--card:#fff;--ink:#22201c;--mut:#7a746b;--acc:#b5573a;--fb:#fbf1e6;--line:#e7e1d8;--ok:#3d7a4f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "DM Sans",system-ui,sans-serif}
+header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{margin:0;font-size:26px}header p{margin:6px 0 0;color:var(--mut)}
+.who{margin-top:10px;font-size:14px}.who input{font:inherit;padding:4px 8px;border:1px solid var(--line);border-radius:6px;width:120px}
+main{max-width:1500px;margin:auto;padding:12px 24px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:18px 0;display:grid;grid-template-columns:minmax(0,1fr) 340px;overflow:hidden}
+.left{padding:18px 20px}.right{border-left:1px solid var(--line);padding:18px;background:#fcfbf9;display:flex;flex-direction:column;gap:10px}
+.top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.n{color:var(--acc);font-weight:700}.t{font-size:19px;font-weight:700}.c{color:var(--mut);font-size:13px}
+.fb{background:var(--fb);border-left:4px solid var(--acc);border-radius:8px;padding:10px 14px;margin:12px 0}
+.fb b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);margin-bottom:4px}.fb ul{margin:0;padding-left:18px}.fb li{margin:2px 0;font-size:15.5px}
+.me{font-size:14px;color:#4a463f;margin:0 0 12px}.me b{color:var(--ink)}
+.imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+figure{margin:0;position:relative;cursor:zoom-in;border-radius:8px;overflow:hidden;border:3px solid transparent}
+figure img{width:100%;display:block;aspect-ratio:3/2;object-fit:cover}
+figcaption{position:absolute;top:6px;left:6px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px}
+figure.sel{border-color:var(--ok)}
+.right h4{margin:0;font-size:13px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.ch{display:flex;flex-wrap:wrap;gap:6px}.ch button{font:inherit;font-size:14px;padding:6px 12px;border:1px solid var(--line);background:#fff;border-radius:20px;cursor:pointer}
+.ch button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+textarea{font:inherit;font-size:14px;width:100%;min-height:150px;flex:1;padding:10px;border:1px solid var(--line);border-radius:8px;resize:vertical}
+.send{font:inherit;font-weight:700;padding:9px;border:0;border-radius:8px;background:var(--acc);color:#fff;cursor:pointer}.st{font-size:12.5px;color:var(--mut);min-height:18px}
+h2{margin:40px 0 4px;font-size:20px}.sub{color:var(--mut);margin:0}
+.wait .left{padding:16px 20px}.q{font-size:14px;color:#4a463f}
+.gen{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:18px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}#lb img{max-width:96vw;max-height:94vh}#lb.on{display:flex}
+@media(max-width:900px){.card{grid-template-columns:1fr}.right{border-left:0;border-top:1px solid var(--line)}.imgs{grid-template-columns:1fr}}
+</style></head><body>
+<header><h1>Sifas, retouches du 30 novembre, batch 2</h1>
+<p>Retours de Julien et les tiens en évidence, l'avant et deux versions A / B. Choisis, écris-moi à droite, puis « Envoyer ». Les images s'agrandissent au clic.</p>
+<div class="who">Ton nom : <input id="who" value="Archi"> <button id="all" class="send" style="padding:6px 14px;margin-left:10px">Tout renvoyer</button> <span id="allst" class="st"></span></div></header>
+<main id="m"></main>
+<div id="lb"><img alt=""></div>
+<script>
+const API="https://script.google.com/macros/s/AKfycbylAR3teyJq9_rgDz15uFi9JDdBelEtAu3dnyvWrBq3xypzgfYV4uWFFgrUx7eUFHD5/exec";const D={"items": [{"k": "v09r2", "av": "r6/prev_v09r2B", "coll": "Everwood", "t": "Fauteuils face aux collines (de face)", "fb": ["Julien : accoudoirs plus cohérents en dimension.", "Toi : version B ok, accoudoirs juste un peu plus courts."], "me": "Repartie de ta version B. Honnêtement, le modèle a à peine raccourci les accoudoirs : la différence est minime. Si ça ne suffit pas, je peux tenter une passe plus forte ou on les retouche à la main."}, {"k": "v09r", "av": "v09r", "coll": "Everwood", "t": "Fauteuils face aux collines (dos)", "fb": ["Julien : revoir la dimension des accoudoirs, sinon OK."], "me": "Même consigne appliquée sur la vue de dos. Même constat : changement très léger."}, {"k": "v10a", "av": "r6/prev_v10A", "coll": "Everwood", "t": "Tomettes, option 1 : livres et tasse", "fb": ["Toi : partir de la A, accoudoirs un peu plus courts.", "Enlever le verre d'eau, mettre un objet (2 propositions)."], "me": "Option 1 : petite pile de livres avec une tasse (l'idée livre + café revient dans tes notes). Accoudoirs : peu de changement."}, {"k": "v10b", "av": "r6/prev_v10A", "coll": "Everwood", "t": "Tomettes, option 2 : petite lanterne Fishman", "fb": ["Même consigne, deuxième objet."], "me": "Option 2 : la petite Fishman (produit Sifas) avec un brin de lavande. Ça fait vivre la table et montre un produit de plus."}, {"k": "v30c", "av": "r6/prev_v30cA", "coll": "Siargao bois clair", "t": "Au bord du lac v2 en bois clair", "fb": ["Toi : les dossiers des chaises ne sont pas bons."], "me": "Dossier refait en un seul panneau de lattes horizontales, sans barre au milieu, comme le packshot BC-0734. A et B corrects, B un peu plus net sur la chaise de gauche."}, {"k": "b2v01x160", "av": "b2v01r", "coll": "Everwood", "t": "Salon face aux montagnes, Konic 160 x 60", "fb": ["Julien : un fauteuil en moins, canapé 2 places, Konic plateau Synteak, tapis et coussins verts ou violets.", "Toi : une option par dimension."], "me": "Konic Synteak pieds blancs 160 x 60, canapé 2 places, tapis, coussins vert sauge."}, {"k": "b2v01x140", "av": "b2v01r", "coll": "Everwood", "t": "Salon face aux montagnes, Konic 140 x 80", "fb": ["Même consigne, l'autre dimension."], "me": "Konic Synteak 140 x 80, coussins violets. La table paraît plus carrée et plus massive qu'en 160 x 60."}, {"k": "v20", "av": "v20r", "coll": "Siargao Mocka", "t": "Au bord du lac v1", "fb": ["Julien : supprimer le petit logo rond derrière le fauteuil.", "Toi : c'est le petit truc rond sur le dossier."], "me": "Pastille ronde retirée sur les deux versions, le reste est identique."}], "wait": []};
+const m=document.getElementById('m');let st={};try{st=JSON.parse(localStorage.getItem('r6')||'{}')}catch(e){}
+function save(){try{localStorage.setItem('r6',JSON.stringify(st))}catch(e){}}
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const BID=id=>id==="general"?"v99g6":id+"r6";
+const META={};
+async function sendOne(id,coll,title){const s=st[id]||{};if(!s.notes&&!s.choice)return true;
+  const body={type:"review",id:BID(id),coll,title,version:s.choice?("Choix "+s.choice):"Notes",who:document.getElementById('who').value||"Archi",validated:s.choice==="A"||s.choice==="B",issues:"",notes:(s.choice?"[Choix : "+s.choice+"] ":"")+(s.notes||"")};
+  try{const r=await fetch(API,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(body)});const j=await r.json();if(!j.ok)throw 0;st[id]={...st[id],sent:new Date().toLocaleString('fr-FR')};save();return true}catch(e){return false}}
+function card(id,coll,title,fbList,me,imgs,n,opts){
+  META[id]=[coll,title];const s=st[id]||{};const d=document.createElement('section');d.className='card'+(imgs?'':' wait');
+  d.innerHTML=`<div class="left"><div class="top"><span class="n">${n}</span><span class="t">${esc(title)}</span><span class="c">${esc(coll)}</span></div>
+  <div class="fb"><b>Retour de Julien</b><ul>${fbList.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul></div>
+  ${me?`<p class="${imgs?'me':'q'}">`:''}${me?'':'<!--'}<b>${imgs?'Ce que j\'ai fait :':'En attente :'}</b> ${esc(me)}</p>${me?'':'-->'}
+  ${imgs?'<div class="imgs">'+imgs.map(([src,full,lab,v])=>`<figure data-v="${v}" data-full="${full}"><img loading="lazy" src="${src}" alt="${lab}"><figcaption>${lab}</figcaption></figure>`).join('')+'</div>':''}</div>
+  <div class="right">${opts?'<h4>Ton choix</h4><div class="ch">'+opts.map(o=>`<button data-o="${o}">${o}</button>`).join('')+'</div>':''}
+  <h4>Tes notes pour moi</h4><textarea placeholder="Ce qui va, ce qui ne va pas, quoi refaire...">${esc(s.notes||'')}</textarea>
+  <button class="send">Envoyer</button><div class="st">${s.sent?'Envoyé le '+s.sent:''}</div></div>`;
+  const ta=d.querySelector('textarea');ta.oninput=()=>{st[id]={...st[id],notes:ta.value};save()};
+  const mark=()=>{d.querySelectorAll('.ch button').forEach(b=>b.classList.toggle('on',b.dataset.o===(st[id]||{}).choice));d.querySelectorAll('figure').forEach(f=>f.classList.toggle('sel',f.dataset.v===(st[id]||{}).choice))};
+  d.querySelectorAll('.ch button').forEach(b=>b.onclick=()=>{st[id]={...st[id],choice:b.dataset.o};save();mark()});mark();
+  d.querySelectorAll('figure').forEach(f=>f.onclick=()=>{const l=document.getElementById('lb');l.querySelector('img').src=f.dataset.full;l.classList.add('on')});
+  d.querySelector('.send').onclick=async()=>{const o=d.querySelector('.st');o.textContent='Envoi...';o.textContent=(await sendOne(id,coll,title))?'Envoyé le '+st[id].sent:"Échec de l'envoi, réessaie"};
+  return d}
+D.items.forEach((x,i)=>m.appendChild(card(x.k,x.coll,x.t,x.fb,x.me,[[x.av.startsWith("r6/")?x.av+"_t.jpg":"th/"+x.av+".jpg",x.av.startsWith("r6/")?x.av+".jpg":"img/"+x.av+".jpg","Avant","av"],["r6/"+x.k+"_A_t.jpg","r6/"+x.k+"_A.jpg","Version A","A"],["r6/"+x.k+"_B_t.jpg","r6/"+x.k+"_B.jpg","Version B","B"]],String(i+1).padStart(2,'0'),["A","B","Aucune, refaire"])));
+
+D.wait.forEach((x,i)=>m.appendChild(card(x.id,x.coll,x.t,[x.fb],x.q,null,"·",null)));
+const g=document.createElement('div');g.innerHTML='<h2>Remarques générales</h2>';m.appendChild(g);
+m.appendChild(card("general","Toutes","Remarques générales",["Tout ce qui ne rentre pas dans une carte."],"",null,"·",null));
+document.getElementById('all').onclick=async()=>{const o=document.getElementById('allst');o.textContent='Envoi...';let ok=0,ko=0,n=0;for(const id in META){const s=st[id]||{};if(!s.notes&&!s.choice)continue;n++;(await sendOne(id,...META[id]))?ok++:ko++}o.textContent=n?(ok+' envoyée(s)'+(ko?', '+ko+' en échec':'')):'Aucune note enregistrée dans ce navigateur'};
+document.getElementById('lb').onclick=e=>e.currentTarget.classList.remove('on');
+</script></body></html>
