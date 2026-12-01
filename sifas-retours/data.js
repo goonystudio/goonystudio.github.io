@@ -50,7 +50,7 @@ window.V=[
  ["mk-lac2","mk","eau","Au bord du lac (variante)",["v30f0"],["MK-0751","MK-0816"],"res"],
  ["mk-pergola","mk","provence","Repas sous la pergola",["b2v07r"],["MK-0894","MK-0869-2"],"res"],
  ["mk-cour","mk","paris","Dîner dans la cour",["v25"],["MK-0894","MK-0869-2"],"res"],
- ["mk-cour2","mk","paris","Dîner dans la cour (variante)",["v26r"],["MK-0894","MK-0869-2"],"res"]
+ ["bc-cour2","bc","paris","Dîner dans la cour (variante)",["v26r"],["BC-0832","BC-0852"],"res"]
 ].map(([id,c,v,t,ver,p,s])=>({id,c,v,t,ver,p,s}));
 window.SECT=[["cat","Catalogue 2027","Les 17 visuels retenus pour le catalogue"],["res","Réseaux sociaux et archives","10 visuels en plus, pour vos réseaux et vos archives"]];
 window.ISS=[["dim","Dimensions"],["real","Réalisme"],["decor","Décor"],["prod","Fidélité au meuble"]];
