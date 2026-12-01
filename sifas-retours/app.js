@@ -1,5 +1,5 @@
 {
-const {P,COLL,VIBE,V,ISS,LET,PEOPLE,OTHER_COLOR,API}=window;
+const {P,COLL,VIBE,V,ISS,LET,PEOPLE,OTHER_COLOR,API,SECT}=window;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const IL=Object.fromEntries(ISS),LI=Object.fromEntries(ISS.map(([k,l])=>[l,k]));
@@ -87,18 +87,22 @@ chips($("#fVibe"),[["all","Toutes"],...Object.entries(VIBE)],"v");
 chips($("#fStat"),[["all","Tous les visuels"],["todo","Pas encore validés par moi"],["mine","Validés par moi"]],"s");
 function renderGrid(){
   let html="";
+  for(const [sk,sl,ss] of SECT){
+  let part="";
   for(const [ck,cl] of Object.entries(COLL)){
     if(F.c!=="all"&&F.c!==ck)continue;
-    const xs=V.filter(x=>x.c===ck&&(F.v==="all"||x.v===F.v)&&(F.s==="all"||(F.s==="mine")===iValidated(x)));
+    const xs=V.filter(x=>x.s===sk&&x.c===ck&&(F.v==="all"||x.v===F.v)&&(F.s==="all"||(F.s==="mine")===iValidated(x)));
     if(!xs.length)continue;
-    html+=`<section class="coll"><h2>${esc(cl)}</h2><div class="grid">`+xs.map(x=>{
+    part+=`<section class="coll"><h2>${esc(cl)}</h2><div class="grid">`+xs.map(x=>{
       const b=bestVer(x),n=x.ver.length,names=visVB(x);
       const bd=names.length?`<span class="badge ok">✓ Validé par ${esc(joinNames(names))}</span>`:"";
       return`<button class="card" data-id="${x.id}"><div class="thumb"><img loading="lazy" src="th/${x.ver[b]}.jpg" alt="">${bd}${n>1?`<span class="stack">${n} versions</span>`:""}</div><div><h3>${esc(x.t)}</h3><div class="meta"><span>${esc(VIBE[x.v])}</span>${x.ver.some(mineTouched)&&!iValidated(x)?'<span class="mine">· vous avez laissé un retour</span>':""}</div></div></button>`}).join("")+`</div></section>`;
   }
+  if(part)html+=`<div class="sect sect-${sk}"><h1>${esc(sl)}</h1><p>${esc(ss)}</p></div>`+part;
+  }
   $("#main").innerHTML=html||`<div class="empty">Aucun visuel ne correspond à ces filtres.</div>`;
-  const okv=V.filter(iValidated).length;
-  $("#mtxt").textContent=me?`Vous avez validé ${okv} / ${V.length} visuels`:`${V.length} visuels à regarder`;$("#mbar").style.width=(okv/V.length*100)+"%";
+  const CV=V.filter(x=>x.s==="cat"),okv=CV.filter(iValidated).length;
+  $("#mtxt").textContent=me?`Catalogue : vous avez validé ${okv} / ${CV.length} visuels`:`${CV.length} visuels catalogue + 10 pour les réseaux`;$("#mbar").style.width=(okv/CV.length*100)+"%";
 }
 $("#main").onclick=e=>{const c=e.target.closest(".card");if(c)location.hash=c.dataset.id};
 
