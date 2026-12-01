@@ -27,8 +27,8 @@ window.VIBE={provence:"Provence et jardins",piscine:"Bord de piscine",paysage:"G
 window.V=[
  ["ew-mer","ew","piscine","Terrasse face à la mer",["v00f"],["EW-0976","EW-0950","EW-KONIC"],"cat"],
  ["ew-loggia","ew","piscine","Loggia en pierre",["v01f"],["EW-0950","KONIC-SAND"],"cat"],
- ["ew-collines","ew","paysage","Fauteuils face aux collines (de dos)",["v09f"],["EW-0950"],"cat"],
- ["ew-collines-face","ew","paysage","Fauteuils face aux collines (de face)",["v09f2"],["EW-0950","HIPS27"],"cat"],
+ ["ew-collines","ew","paysage","Fauteuils face aux collines (de dos)",["v09g"],["EW-0950"],"cat"],
+ ["ew-collines-face","ew","paysage","Fauteuils face aux collines (de face)",["v09g2"],["EW-0950","HIPS27"],"cat"],
  ["ew-tomettes","ew","paysage","Terrasse en tomettes au couchant",["v10f"],["EW-0918","EW-0950","KONIC-SAND","HIPS27","FISHMAN1"],"cat"],
  ["ew-montagnes","ew","paysage","Salon face aux montagnes (2 options de table)",["b2v01f1","b2v01f2"],["EW-0976","EW-0950","KONIC-SYNTEAK"],"cat"],
  ["bc-balcon","bc","paris","Balcon parisien",["v15"],["BC-0734","BC-0814"],"cat"],
