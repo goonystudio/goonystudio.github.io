@@ -35,7 +35,7 @@ window.V=[
  ["bc-olivier","bc","provence","Repas sous l'olivier",["v16f"],["BC-0832","BC-0852"],"cat"],
  ["bc-rooftop","bc","paris","Repas sur les toits",["v17f"],["BC-0832","BC-0852"],"cat"],
  ["bc-repas-dessus","bc","provence","Repas vu du dessus",["b2v06f"],["BC-0832","BC-0852"],"cat"],
- ["bc-rooftop-urbain","bc","paris","Rooftop urbain",["b2v08r"],["BC-0766","BC-0814"],"cat"],
+ ["bc-rooftop-urbain","bc","paris","Rooftop urbain",["b2v08f"],["BC-0766","BC-0814"],"cat"],
  ["bc-cour","bc","paris","Dîner dans la cour",["v26f"],["BC-0832","BC-0852"],"cat"],
  ["bc-lac","bc","eau","Au bord du lac (2 propositions)",["v30f1","v30f2"],["BC-0734","BC-0814"],"cat"],
  ["bc-pergola","bc","provence","Repas sous la pergola",["b2v07f"],["BC-0832","BC-0852"],"cat"],
