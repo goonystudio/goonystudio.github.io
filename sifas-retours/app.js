@@ -102,7 +102,7 @@ function renderGrid(){
   }
   $("#main").innerHTML=html||`<div class="empty">Aucun visuel ne correspond à ces filtres.</div>`;
   const CV=V.filter(x=>x.s==="cat"),okv=CV.filter(iValidated).length;
-  $("#mtxt").textContent=me?`Catalogue : vous avez validé ${okv} / ${CV.length} visuels`:`${CV.length} visuels catalogue + 10 pour les réseaux`;$("#mbar").style.width=(okv/CV.length*100)+"%";
+  $("#mtxt").textContent=me?`Catalogue : vous avez validé ${okv} / ${CV.length} visuels`:`17 visuels catalogue + ${V.length-CV.length} pour les réseaux`;$("#mbar").style.width=(okv/CV.length*100)+"%";
 }
 $("#main").onclick=e=>{const c=e.target.closest(".card");if(c)location.hash=c.dataset.id};
 

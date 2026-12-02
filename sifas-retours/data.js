@@ -25,34 +25,35 @@ window.P={
 window.COLL={ew:"Everwood",bc:"Siargao bois clair",mk:"Siargao Mocka"};
 window.VIBE={provence:"Provence et jardins",piscine:"Bord de piscine",paysage:"Grands paysages",paris:"Paris et toits",eau:"Bord de l'eau"};
 window.V=[
- ["ew-mer","ew","piscine","Terrasse face à la mer",["v00f"],["EW-0976","EW-0950","EW-KONIC"],"cat"],
- ["ew-loggia","ew","piscine","Loggia en pierre",["v01f"],["EW-0950","KONIC-SAND"],"cat"],
- ["ew-collines","ew","paysage","Fauteuils face aux collines (de dos)",["v09g"],["EW-0950"],"cat"],
- ["ew-collines-face","ew","paysage","Fauteuils face aux collines (de face)",["v09g2"],["EW-0950","HIPS27"],"cat"],
- ["ew-tomettes","ew","paysage","Terrasse en tomettes au couchant",["v10f"],["EW-0918","EW-0950","KONIC-SAND","HIPS27","FISHMAN1"],"cat"],
- ["ew-montagnes","ew","paysage","Salon face aux montagnes (2 options de table)",["b2v01f1","b2v01f2"],["EW-0976","EW-0950","KONIC-SYNTEAK"],"cat"],
- ["bc-balcon","bc","paris","Balcon parisien",["v15"],["BC-0734","BC-0814"],"cat"],
- ["bc-olivier","bc","provence","Repas sous l'olivier",["v16f"],["BC-0832","BC-0852"],"cat"],
- ["bc-rooftop","bc","paris","Repas sur les toits",["v17f"],["BC-0832","BC-0852"],"cat"],
- ["bc-repas-dessus","bc","provence","Repas vu du dessus",["b2v06f"],["BC-0832","BC-0852"],"cat"],
- ["bc-rooftop-urbain","bc","paris","Rooftop urbain",["b2v08f"],["BC-0766","BC-0814"],"cat"],
- ["bc-cour","bc","paris","Dîner dans la cour",["v26f"],["BC-0832","BC-0852"],"cat"],
- ["bc-lac","bc","eau","Au bord du lac (2 propositions)",["v30f1","v30f2"],["BC-0734","BC-0814"],"cat"],
- ["bc-pergola","bc","provence","Repas sous la pergola",["b2v07f"],["BC-0832","BC-0852"],"cat"],
- ["mk-lac","mk","eau","Au bord du lac",["v20f"],["MK-0751","MK-0816"],"cat"],
- ["mk-mur","mk","provence","Salon contre le mur en pierre",["v21f"],["MK-0730","MK-0751","MK-0819"],"cat"],
- ["mk-toits","mk","paris","Salon sur les toits de Paris",["v27f"],["MK-0730","MK-0751","MK-0819","FISHMAN1","FISHMAN3"],"cat"],
- ["ew-canape2","ew","paysage","Canapé 2 places face aux montagnes",["b2v03r","b2v04r"],["EW-0976"],"res"],
- ["bc-piscine","bc","piscine","Canapé au bord de la piscine",["v14f"],["BC-0766","BC-0811"],"res"],
- ["bc-fleurs","bc","provence","Fauteuil dans les massifs",["v11r"],["BC-0734","BC-0814"],"res"],
- ["bc-olivier2","bc","provence","Repas sous l'olivier (variante)",["v19r"],["BC-0832","BC-0852"],"res"],
- ["bc-rooftop-urbain2","bc","paris","Rooftop urbain (variante)",["b2v09"],["BC-0766","BC-0814"],"res"],
- ["mk-lac2","mk","eau","Au bord du lac (variante)",["v30f0"],["MK-0751","MK-0816"],"res"],
- ["mk-pergola","mk","provence","Repas sous la pergola",["b2v07r"],["MK-0894","MK-0869-2"],"res"],
- ["mk-cour","mk","paris","Dîner dans la cour",["v25"],["MK-0894","MK-0869-2"],"res"],
- ["bc-cour2","bc","paris","Dîner dans la cour (variante)",["v26r"],["BC-0832","BC-0852"],"res"]
+ ["ew-mer","ew","piscine","Terrasse face à la mer",["vfC01"],["EW-0976","EW-0950","EW-KONIC"],"cat"],
+ ["ew-loggia","ew","piscine","Loggia en pierre",["vfC02"],["EW-0950","KONIC-SAND"],"cat"],
+ ["ew-collines","ew","paysage","Fauteuils face aux collines (de dos)",["vfC03"],["EW-0950","HIPS27"],"cat"],
+ ["ew-collines-face","ew","paysage","Fauteuils face aux collines (de face)",["vfC04"],["EW-0950","HIPS27"],"cat"],
+ ["ew-tomettes","ew","paysage","Terrasse en tomettes au couchant",["vfC05"],["EW-0976","EW-0950","KONIC-SAND","HIPS27","FISHMAN1"],"cat"],
+ ["ew-montagnes","ew","paysage","Salon face aux montagnes (2 options)",["vfC06a","vfC06b"],["EW-0976","EW-0950","KONIC-SYNTEAK"],"cat"],
+ ["bc-balcon","bc","paris","Balcon parisien",["vfC07"],["BC-0734","BC-0814"],"cat"],
+ ["bc-olivier","bc","provence","Repas sous l'olivier",["vfC08"],["BC-0832","BC-0852"],"cat"],
+ ["bc-rooftop","bc","paris","Repas sur les toits",["vfC09"],["BC-0832","BC-0852"],"cat"],
+ ["bc-repas-dessus","bc","provence","Repas vu du dessus",["vfC10"],["BC-0832","BC-0852"],"cat"],
+ ["bc-rooftop-urbain","bc","paris","Rooftop urbain",["vfC11"],["BC-0766","BC-0814"],"cat"],
+ ["bc-cour","bc","paris","Dîner dans la cour",["vfC12"],["BC-0832","BC-0852"],"cat"],
+ ["bc-lac","bc","eau","Au bord du lac",["vfC13"],["BC-0734","BC-0814"],"cat"],
+ ["bc-pergola","bc","provence","Repas sous la pergola",["vfC14"],["BC-0832","BC-0852"],"cat"],
+ ["mk-lac","mk","eau","Au bord du lac",["vfC15"],["MK-0751","MK-0816"],"cat"],
+ ["mk-mur","mk","provence","Salon contre le mur en pierre",["vfC16"],["MK-0730","MK-0751","MK-0819"],"cat"],
+ ["mk-toits","mk","paris","Salon sur les toits de Paris",["vfC17"],["MK-0730","MK-0751","MK-0819","FISHMAN1","FISHMAN3"],"cat"],
+ ["ew-canape2","ew","paysage","Canapé 2 places face aux montagnes",["vfR01","vfR02"],["EW-0976"],"res"],
+ ["ew-montagnes-160","ew","paysage","Salon face aux montagnes (table 160 x 60)",["vfR03"],["EW-0918","EW-0950","KONIC-SYNTEAK"],"res"],
+ ["bc-piscine","bc","piscine","Canapé au bord de la piscine",["vfR08"],["BC-0766","BC-0811"],"res"],
+ ["bc-fleurs","bc","provence","Fauteuil dans les massifs",["vfR04"],["BC-0734","BC-0814"],"res"],
+ ["bc-olivier2","bc","provence","Repas sous l'olivier (variante)",["vfR05"],["BC-0832","BC-0852"],"res"],
+ ["bc-rooftop-urbain2","bc","paris","Rooftop urbain (variante)",["vfR06"],["BC-0766","BC-0814"],"res"],
+ ["bc-cour2","bc","paris","Dîner dans la cour (variante)",["vfR07"],["BC-0832","BC-0852"],"res"],
+ ["mk-lac2","mk","eau","Au bord du lac (variante)",["vfR09"],["MK-0751","MK-0816"],"res"],
+ ["mk-pergola","mk","provence","Repas sous la pergola",["vfR10"],["MK-0894","MK-0869-2"],"res"],
+ ["mk-cour","mk","paris","Dîner dans la cour",["vfR11"],["MK-0894","MK-0869-2"],"res"]
 ].map(([id,c,v,t,ver,p,s])=>({id,c,v,t,ver,p,s}));
-window.SECT=[["cat","Catalogue 2027","Les 17 visuels retenus pour le catalogue"],["res","Réseaux sociaux et archives","10 visuels en plus, pour vos réseaux et vos archives"]];
+window.SECT=[["cat","Catalogue 2027","Les 17 visuels retenus pour le catalogue (4K)"],["res","Réseaux sociaux et archives","Visuels en plus, pour vos réseaux et vos archives (2K)"]];
 window.ISS=[["dim","Dimensions"],["real","Réalisme"],["decor","Décor"],["prod","Fidélité au meuble"]];
 window.LET="ABCDEFG";
 window.PEOPLE=[["Alex","#2f6fe4"],["Hugo","#f08a24"],["Julien","#8b5cf6"],["Michelle","#e0457b"],["Archi","#e2392b"]];

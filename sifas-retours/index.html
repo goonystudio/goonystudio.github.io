@@ -47,6 +47,7 @@ button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid va
 .lbl{font-size:13px;color:var(--mute);font-weight:600}
 main{max-width:1400px;margin:auto;padding:8px max(4vw,16px) 80px}
 .coll{margin-top:34px}
+.dlbar{max-width:1400px;margin:18px auto 0;padding:16px max(4vw,16px);display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;background:var(--ink);color:var(--bg);border-radius:16px}.dlbar b{font:800 18px Archivo}.dlbar span{opacity:.75;margin-right:auto}.dlb{font:700 15px Inter;text-decoration:none;padding:10px 16px;border-radius:999px;background:var(--bg);color:var(--ink)}.dlb.alt{background:transparent;color:var(--bg);border:1px solid var(--bg)}
 .sect{max-width:1400px;margin:54px auto 0;padding:22px 0 0;border-top:3px solid var(--ink)}.sect:first-child{margin-top:20px}.sect h1{margin:0;font-size:clamp(30px,3.6vw,44px);font-weight:800;letter-spacing:-.02em}.sect p{margin:6px 0 0;color:var(--mute);font:500 16px Inter}.sect-res{border-top-color:var(--mute)}
 .coll h2{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.015em;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .coll h2 small{font:500 15px Inter;color:var(--mute)}
@@ -155,6 +156,7 @@ textarea{width:100%;min-height:130px;border:1px solid var(--line);border-radius:
   <button class="btn" id="recapBtn">Mes retours</button>
 </div></header>
 <div class="banner err" id="errBanner"></div>
+<div class="dlbar" id="dlbar"><b>Sélection finale · 3 décembre</b><span>Tous les visuels en haute définition</span><a class="dlb" href="dl/Sifas_2027_Catalogue_4K.zip" download>Télécharger le catalogue (17 visuels, 4K)</a><a class="dlb alt" href="dl/Sifas_2027_Reseaux_archives_2K.zip" download>Télécharger réseaux et archives (2K)</a></div>
 <div class="filters">
   <span class="lbl">Collection</span><div class="seg" id="fColl"></div>
   <span class="lbl">Ambiance</span><div class="seg" id="fVibe"></div>
@@ -213,7 +215,7 @@ textarea{width:100%;min-height:130px;border:1px solid var(--line);border-radius:
   <div class="list" id="recapList"></div>
 </aside>
 
-<script src="data.js?v=20261201d"></script>
-<script src="app.js?v=20261201d"></script>
+<script src="data.js?v=20261203a"></script>
+<script src="app.js?v=20261203a"></script>
 </body>
 </html>
