@@ -41,7 +41,7 @@ window.V=[
  ["bc-pergola","bc","provence","Repas sous la pergola",["vfC14"],["BC-0832","BC-0852"],"cat"],
  ["mk-lac","mk","eau","Au bord du lac",["vfC15"],["MK-0751","MK-0816"],"cat"],
  ["mk-mur","mk","provence","Salon contre le mur en pierre",["vfC16"],["MK-0730","MK-0751","MK-0819"],"cat"],
- ["mk-toits","mk","paris","Salon sur les toits de Paris",["vfC17"],["MK-0730","MK-0751","MK-0819","FISHMAN1","FISHMAN3"],"cat"],
+ ["mk-toits","mk","paris","Salon sur les toits de Paris",["vfC17b"],["MK-0730","MK-0751","MK-0819","FISHMAN1","FISHMAN3"],"cat"],
  ["ew-canape2","ew","paysage","Canapé 2 places face aux montagnes",["vfR01","vfR02"],["EW-0976"],"res"],
  ["ew-montagnes-160","ew","paysage","Salon face aux montagnes (table 160 x 60)",["vfR03"],["EW-0918","EW-0950","KONIC-SYNTEAK"],"res"],
  ["bc-piscine","bc","piscine","Canapé au bord de la piscine",["vfR08"],["BC-0766","BC-0811"],"res"],
