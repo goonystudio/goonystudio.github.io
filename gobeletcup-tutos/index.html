@@ -657,13 +657,13 @@ const TITLE="Ajoute ton texte";
 $('aTtl').innerHTML=[...TITLE].map(c=>`<span>${c===' '?'&nbsp;':c}</span>`).join('');
 const letters=[...$('aTtl').children];
 /* cursor path keyframes: [t, x%, y%] relative to stage */
-const CK=[[2.6,78,82],[3.3,9.6,32],[4.0,9.6,32],[4.8,40,40],[5.6,86,30.5],[6.2,86,30.5],[7.0,84,53],[7.6,83.2,52],[8.4,80,72],[8.8,80,72],[9.7,88,72],[10.4,92,90]];
+const CK=[[2.6,78,82],[3.3,8.7,37.3],[4.0,8.7,37.3],[4.8,40,40],[5.6,80.1,28.8],[6.2,80.1,28.8],[7.0,74,58],[7.6,73,59.8],[8.3,74.9,81.8],[8.6,74.9,81.8],[9.6,86.6,71.7],[10.4,92,90]];
 function cursorAt(t){
   if(t<=CK[0][0])return[CK[0][1],CK[0][2]];
   for(let i=0;i<CK.length-1;i++){const[a,x1,y1]=CK[i],[b,x2,y2]=CK[i+1];if(t<=b){const k=eio(p(t,a,b));return[lerp(x1,x2,k),lerp(y1,y2,k)]}}
   const l=CK[CK.length-1];return[l[1],l[2]];
 }
-const CLICKS=[[3.85,9.6,32],[5.95,86,30.5],[7.75,83.2,52],[8.6,80,72]];
+const CLICKS=[[3.85,8.7,37.3],[5.95,80.1,28.8],[7.75,73,59.8],[8.6,74.9,81.8]];
 const CAPS=[[3.2,5.3,'1.','Clique sur Texte'],[5.3,7.1,'2.','Choisis ta police'],[7.1,8.5,'3.','Ta couleur'],[8.5,10.4,'4.','Ajuste la taille']];
 function render(t){
   // scene A
