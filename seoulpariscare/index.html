@@ -256,7 +256,7 @@ dialog.fiche::backdrop{background:rgba(20,17,16,.6);backdrop-filter:blur(6px)}
 @keyframes ashine{0%{-webkit-mask-position:100% 0;mask-position:100% 0}100%{-webkit-mask-position:0 0;mask-position:0 0}}
 .a-rise{animation:arise 4s cubic-bezier(.2,.8,.2,1) infinite}
 @keyframes arise{0%{opacity:0;filter:blur(10px);transform:translateY(14px) scale(.96)}30%,80%{opacity:1;filter:none;transform:none}100%{opacity:0;filter:blur(6px)}}
-.a-hop{animation:hop 3s ease-in-out infinite}
+.a-hop{max-height:150px!important;animation:hop 3s ease-in-out infinite}
 @keyframes hop{0%,60%,100%{transform:translateY(0) rotate(0)}70%{transform:translateY(-22px) rotate(-6deg)}80%{transform:translateY(0) rotate(3deg)}}
 .type-anim .tw{font-size:1.35rem;white-space:nowrap;overflow:hidden;border-right:2px solid #E4498F;max-width:0;animation:tw 5s steps(34) infinite}
 @keyframes tw{0%{max-width:0}55%,90%{max-width:100%}100%{max-width:0}}
@@ -328,7 +328,7 @@ dialog.fiche::backdrop{background:rgba(20,17,16,.6);backdrop-filter:blur(6px)}
   .cs-duo{grid-template-columns:1fr 1fr}.cs-grid{grid-column:1/-1}.phone{width:100%}
   .cups{grid-template-columns:repeat(3,1fr);gap:8px}
 }
-@media (max-width:520px){.kit{grid-template-columns:1fr}.board,.board.b3,.board.b2{grid-template-columns:1fr}}
+@media (max-width:520px){.type-anim .tw{font-size:.9rem}.count{font-size:2.6rem}.kit{grid-template-columns:1fr}.board,.board.b3,.board.b2{grid-template-columns:1fr}}
 
 footer{padding:34px 0;font-size:.8rem;color:var(--muted);background:var(--cream)}
 footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
