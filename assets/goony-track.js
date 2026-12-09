@@ -7,7 +7,7 @@ var U='https://ntfy.sh/'+((me&&me.dataset.topic)||'goony-spc-db405befc321');
 if(navigator.webdriver)return;
 if(/[?&]moi\b/.test(location.search)){localStorage.setItem('goony_me','1');return}
 if(localStorage.getItem('goony_me'))return;
-function send(t,m,g){try{var u=U+'?title='+encodeURIComponent(PAGE+' : '+t)+'&tags='+encodeURIComponent(g||'eyes')+(/hourglass|movie|loud/.test(g||'')?'':'&priority=high');if(!(navigator.sendBeacon&&navigator.sendBeacon(u,m)))fetch(u,{method:'POST',body:m,keepalive:true,mode:'no-cors'})}catch(e){}}
+function send(t,m,g){try{var u=U+'?title='+encodeURIComponent(PAGE+' : '+t)+'&tags='+encodeURIComponent(g||'eyes');if(!(navigator.sendBeacon&&navigator.sendBeacon(u,m)))fetch(u,{method:'POST',body:m,keepalive:true,mode:'no-cors'})}catch(e){}}
 var dev=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'mobile':'ordinateur';
 var ref=document.referrer?new URL(document.referrer).hostname:'lien direct ou e-mail';
 var t0=Date.now(),maxS=0,done=0,seen=[],sent={};

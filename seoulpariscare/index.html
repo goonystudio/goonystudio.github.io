@@ -777,7 +777,7 @@ document.querySelectorAll('.cs video,.phone video').forEach(x=>x.addEventListene
 var q=location.search;if(/[?&]moi\b/.test(q)){localStorage.setItem('goony_me','1');return}
 if(localStorage.getItem('goony_me'))return;
 var U='https://ntfy.sh/goony-spc-db405befc321';
-function send(title,msg,tags){try{var u=U+'?title='+encodeURIComponent(title)+'&tags='+encodeURIComponent(tags||'eyes')+(/hourglass|movie|loud|mag/.test(tags||'')?'':'&priority=high');if(!(navigator.sendBeacon&&navigator.sendBeacon(u,msg)))fetch(u,{method:'POST',body:msg,keepalive:true,mode:'no-cors'})}catch(e){}}
+function send(title,msg,tags){try{var u=U+'?title='+encodeURIComponent(title)+'&tags='+encodeURIComponent(tags||'eyes');if(!(navigator.sendBeacon&&navigator.sendBeacon(u,msg)))fetch(u,{method:'POST',body:msg,keepalive:true,mode:'no-cors'})}catch(e){}}
 var dev=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'mobile':'ordinateur';
 var ref=document.referrer?new URL(document.referrer).hostname:'lien direct ou e-mail';
 var t0=Date.now(),maxS=0,sent={};
