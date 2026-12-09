@@ -330,6 +330,18 @@ dialog.fiche::backdrop{background:rgba(20,17,16,.6);backdrop-filter:blur(6px)}
 }
 @media (max-width:520px){.type-anim .tw{font-size:.9rem}.count{font-size:2.6rem}.kit{grid-template-columns:1fr}.board,.board.b3,.board.b2{grid-template-columns:1fr}}
 
+.drawer{position:fixed;top:0;left:0;bottom:0;width:min(1180px,94vw);background:var(--cream);z-index:300;overflow-y:auto;overscroll-behavior:contain;transform:translateX(-104%);transition:transform .6s var(--ease);box-shadow:30px 0 80px rgba(20,17,16,.25)}
+.drawer.open{transform:none}
+.drawer .cs{border-top:0;padding:70px 0 90px}
+.drawer .cs .wrap{padding:0 clamp(20px,4vw,56px)}
+.drawer .dx{position:sticky;top:16px;float:right;margin:16px 16px -56px 0;z-index:5;width:46px;height:46px;border-radius:50%;border:0;background:var(--ink);color:var(--cream);font-size:1.5rem;cursor:pointer}
+.dshade{position:fixed;inset:0;background:rgba(20,17,16,.55);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .5s var(--ease);z-index:250}
+.dshade.on{opacity:1;pointer-events:auto}
+body.lock{overflow:hidden}
+.rcard{font:inherit;color:inherit;text-align:left;padding:0;cursor:pointer;width:100%}
+.drawer .rv{opacity:1;transform:none}
+@media (max-width:860px){.drawer{width:100vw}}
+
 footer{padding:34px 0;font-size:.8rem;color:var(--muted);background:var(--cream)}
 footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
@@ -522,16 +534,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
     <h2 class="rv">Quelques marques<br><em>qu'on accompagne.</em></h2>
     <p class="lead rv">Pour chaque marque : le contenu réalisé, puis l'univers qu'on fait vivre autour. Logo décliné et animé, palette, typographies, boutons, éléments graphiques. C'est ce socle que nous construirions pour chacune de vos maisons.</p>
     <div class="rgrid">
-      <a class="rcard rv" href="#cs-ezus"><div class="th"><img src="cs-ez-3.jpg" alt="Film Ezus" loading="lazy"></div><div class="bd"><h3>Ezus</h3><div class="cat">Logiciel voyage · film d'annonce</div><span class="more">Voir le projet ↓</span></div></a>
-      <a class="rcard rv" href="#cs-gobelet"><div class="th"><img src="cs-gc-1.jpg" alt="Gobelet Cupchella en festival" loading="lazy"></div><div class="bd"><h3>GobeletCup</h3><div class="cat">Gobelets personnalisés · film et kit</div><span class="more">Voir le projet ↓</span></div></a>
-      <a class="rcard rv" href="#cs-cede"><div class="th"><img src="cs-cede-3.jpg" alt="Teaser Cede Arena" loading="lazy"></div><div class="bd"><h3>Cede Arena</h3><div class="cat">Tech · teaser de tournoi</div><span class="more">Voir le projet ↓</span></div></a>
-      <a class="rcard rv" href="#cs-art"><div class="th"><img src="cs-art-4.jpg" alt="Atelier L'Artelier" loading="lazy" style="object-position:50% 40%"></div><div class="bd"><h3>L'Artelier</h3><div class="cat">Sellerie et déco · vidéos</div><span class="more">Voir le projet ↓</span></div></a>
+      <button class="rcard rv" data-d="cs-ezus" type="button"><div class="th"><img src="ref-ezus.jpg" alt="Film Ezus" loading="lazy"></div><div class="bd"><h3>Ezus</h3><div class="cat">Logiciel voyage · film d'annonce</div><span class="more">Ouvrir le projet →</span></div></button>
+      <button class="rcard rv" data-d="cs-gobelet" type="button"><div class="th" style="background:#2CAFA5;display:grid;place-items:center"><img src="ref-gc-logo-w.png" alt="GobeletCup" style="width:62%;height:auto;object-fit:contain" loading="lazy"></div><div class="bd"><h3>GobeletCup</h3><div class="cat">Gobelets personnalisés · film et kit</div><span class="more">Ouvrir le projet →</span></div></button>
+      <button class="rcard rv" data-d="cs-cede" type="button"><div class="th"><img src="ref-cede.jpg" alt="Teaser Cede Arena" loading="lazy"></div><div class="bd"><h3>Cede Arena</h3><div class="cat">Tech · teaser de tournoi</div><span class="more">Ouvrir le projet →</span></div></button>
+      <button class="rcard rv" data-d="cs-art" type="button"><div class="th"><img src="ref-artelier.jpg" alt="Vidéo L'Artelier" loading="lazy" style="object-position:50% 45%"></div><div class="bd"><h3>L'Artelier</h3><div class="cat">Sellerie et déco · vidéos</div><span class="more">Ouvrir le projet →</span></div></button>
     </div>
+    <div class="rv" style="margin-top:34px"><a class="btn" href="https://www.goonystudio.com" target="_blank" rel="noopener">Voir le portfolio complet <span class="ar">→</span></a></div>
   </div>
 </section>
 
+<div class="dshade" id="dshade"></div>
 <!-- ===== EZUS ===== -->
-<section class="cs cs-ezus" id="cs-ezus">
+<div class="drawer" id="cs-ezus" role="dialog" aria-modal="true" aria-label="Ezus" data-name="Ezus"><button class="dx" type="button" aria-label="Fermer">×</button>
+<section class="cs cs-ezus">
   <div class="wrap">
     <div class="cs-head rv">
       <span class="cs-n">01</span>
@@ -565,9 +580,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
     </div>
   </div>
 </section>
+</div>
 
 <!-- ===== GOBELETCUP ===== -->
-<section class="cs cs-gobelet" id="cs-gobelet">
+<div class="drawer" id="cs-gobelet" role="dialog" aria-modal="true" aria-label="GobeletCup" data-name="GobeletCup"><button class="dx" type="button" aria-label="Fermer">×</button>
+<section class="cs cs-gobelet">
   <div class="wrap">
     <div class="cs-head rv">
       <span class="cs-n">02</span>
@@ -614,9 +631,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
     </div>
   </div>
 </section>
+</div>
 
 <!-- ===== CEDE ARENA ===== -->
-<section class="cs cs-cede dark" id="cs-cede">
+<div class="drawer" id="cs-cede" role="dialog" aria-modal="true" aria-label="Cede Arena" data-name="Cede Arena"><button class="dx" type="button" aria-label="Fermer">×</button>
+<section class="cs cs-cede dark">
   <div class="wrap">
     <div class="cs-head rv">
       <span class="cs-n">03</span>
@@ -649,9 +668,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
     </div>
   </div>
 </section>
+</div>
 
 <!-- ===== L'ARTELIER ===== -->
-<section class="cs cs-art" id="cs-art">
+<div class="drawer" id="cs-art" role="dialog" aria-modal="true" aria-label="L'Artelier" data-name="L'Artelier"><button class="dx" type="button" aria-label="Fermer">×</button>
+<section class="cs cs-art">
   <div class="wrap">
     <div class="cs-head rv">
       <span class="cs-n">04</span>
@@ -685,9 +706,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
       </div></div>
       <div class="b-card"><h4>Titre d'épisode animé</h4><div class="anim" style="background:#E9EAE3"><div class="ep"><span>Épisode 02</span><b>Hôtel Villa Genesis</b></div></div></div>
     </div>
-    <div class="rv" style="margin-top:46px"><a class="btn" href="https://www.goonystudio.com" target="_blank" rel="noopener">Voir le portfolio complet <span class="ar">→</span></a></div>
   </div>
 </section>
+</div>
 
 
 <section class="tarifs" id="tarifs">
@@ -741,6 +762,13 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
 const v=document.getElementById('v'),sb=document.getElementById('snd');
 sb.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted){v.volume=.8;v.currentTime=0;v.play()}sb.textContent=v.muted?'Activer le son':'Couper le son'});
+
+(function(){var sh=document.getElementById('dshade'),cur=null;
+function close(){if(!cur)return;cur.classList.remove('open');sh.classList.remove('on');document.body.classList.remove('lock');cur.querySelectorAll('video').forEach(function(x){x.pause()});cur=null}
+function open(id){var d=document.getElementById(id);if(!d)return;close();cur=d;d.scrollTop=0;d.classList.add('open');sh.classList.add('on');document.body.classList.add('lock');document.dispatchEvent(new CustomEvent('drawer',{detail:d.dataset.name}))}
+document.querySelectorAll('[data-d]').forEach(function(b){b.addEventListener('click',function(){open(b.dataset.d)})});
+document.querySelectorAll('.drawer .dx').forEach(function(b){b.addEventListener('click',close)});
+sh.addEventListener('click',close);addEventListener('keydown',function(e){if(e.key==='Escape')close()});})();
 document.querySelectorAll('.count').forEach(el=>{let t=+el.dataset.count;setInterval(()=>{t=t>0?t-1:600;el.textContent=String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')},1000)});
 document.querySelectorAll('.cs video,.phone video').forEach(x=>x.addEventListener('play',()=>{document.querySelectorAll('.cs video,.phone video').forEach(o=>{if(o!==x)o.pause()});if(!v.paused)v.pause()}));
 </script>
@@ -759,6 +787,7 @@ document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a)
  if(/\.pdf$/i.test(h))send('Seoul Paris Care : PDF téléchargé','La proposition tarifaire vient d\'être téléchargée.','page_facing_up,tada');
  else if(/calendar\.app/.test(h))send('Seoul Paris Care : clic sur Réserver un appel','Elle a ouvert ton agenda de réservation.','calendar,fire');
  else if(/^mailto:|^tel:/.test(h))send('Seoul Paris Care : clic contact',h.replace(/^(mailto|tel):/,''),'telephone_receiver')});
+document.addEventListener('drawer',function(e){var k='d_'+e.detail;if(sent[k])return;sent[k]=1;send('Seoul Paris Care : référence ouverte',e.detail,'mag')});
 var sb2=document.getElementById('snd');if(sb2)sb2.addEventListener('click',function(){if(!sent.snd){sent.snd=1;send('Seoul Paris Care : son activé','Elle regarde l\'exemple avec le son.','loud_sound')}});
 document.querySelectorAll('.cs video,.phone video').forEach(function(v){v.addEventListener('play',function(){var n=(v.querySelector('source')||{}).getAttribute?v.querySelector('source').getAttribute('src'):'video';if(sent[n])return;sent[n]=1;send('Seoul Paris Care : vidéo lancée',n,'movie_camera')})});
 var done=0;document.addEventListener('visibilitychange',function(){if(document.visibilityState!=='hidden'||done)return;var s=Math.round((Date.now()-t0)/1000);if(s<15)return;done=1;send('Seoul Paris Care : fin de visite',Math.floor(s/60)+' min '+(s%60)+' s sur la page, lue à '+Math.min(maxS,100)+' %.','hourglass')});
