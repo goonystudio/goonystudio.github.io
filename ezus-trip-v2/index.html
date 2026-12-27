@@ -266,10 +266,18 @@ footer.g b{color:#fff;font-weight:900;letter-spacing:-.5px}footer.g b span{color
       <div><h3>Le message en une phrase</h3><p class="phrase">Avec Ezus Trip, le carnet de voyage de votre agence passe dans la poche de vos clients : à vos couleurs, toujours à jour, et le lien avec eux ne s'arrête plus au départ.</p></div>
     </div>
     <div class="sec"><h3>Le récit en trois temps</h3><div class="acts" id="acts"></div></div>
+    <div class="sec"><h3>Premiers plans animés</h3><p class="lead">Six plans clés déjà animés à partir des images du storyboard, pour sentir le rythme et la lumière du film. Ce sont des essais : le montage, l'étalonnage et les effets viendront ensuite.</p><div class="clips">
+<figure><video src="p03.mp4" poster="p03.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption><b>Plan 3</b> · Les pages se soulèvent</figcaption></figure>
+<figure><video src="p04.mp4" poster="p04.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption><b>Plan 4</b> · L'envol par la fenêtre</figcaption></figure>
+<figure><video src="p05.mp4" poster="p05.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption><b>Plan 5</b> · Au-dessus des toits</figcaption></figure>
+<figure><video src="p06.mp4" poster="p06.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption><b>Plan 6</b> · Machu Picchu, la page se pose</figcaption></figure>
+<figure><video src="p10.mp4" poster="p10.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption><b>Plan 10</b> · Le selfie envoyé à l'agence</figcaption></figure>
+<figure><video src="p11.mp4" poster="p11.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption><b>Plan 11</b> · Le merci arrive à l'agence</figcaption></figure>
+</div></div>
     <div class="sec"><h3>Animatique</h3><p class="lead">Le film en accéléré, plan par plan, avec les textes, les sous-titres et le logo en coin.</p>
       <div class="scard"><div class="stage" id="stage"></div><div class="scap"><span><b>Animatique · 37 s</b> · 12 plans</span><button class="rbtn" id="replay">Rejouer</button></div></div></div>
     <div class="sec"><h3>Storyboard plan par plan</h3><p class="lead">Images clés générées pour le storyboard, cliquez pour agrandir. Les écrans d'Ezus et de l'app sont des maquettes d'intention : le film final utilisera vos enregistrements.</p><div class="board" id="board"></div></div>
-    <div class="sec"><h3>Voix off et sous-titres</h3><div class="vo" id="vo"></div></div>
+    <div class="sec"><h3>Voix off et sous-titres</h3><p class="lead">En anglais, la langue de la voix off de base.</p><div class="vo" id="vo"></div></div>
     <div class="sec shots"><h3>Shotlist</h3><div class="timeline" id="tl" aria-hidden="true"></div>
       <div class="legend"><span><i class="t-shot"></i>Plan tourné (IA)</span><span><i class="t-screen"></i>Interface</span><span><i class="t-card"></i>Motion design</span><span>Total 37 s</span></div>
       <div class="tablewrap"><table><thead><tr><th>#</th><th>Timecode</th><th>Valeur</th><th>Sujet / action</th><th>Texte à l'écran</th><th>Son</th></tr></thead><tbody id="sl"></tbody></table></div></div>
@@ -551,38 +559,38 @@ P.split=()=>`<rect width="160" height="90" fill="#F4F3F0"/>`+P.ezus(4,14,98,62,{
 
 /* ===== le film V2 ===== */
 const SH = [
- {a:0,b:2,type:'card',plan:'Motion',t:"Ouverture resserrée : lockup Ezus Trip",cam:"Fixe, le logo glisse",osd:"Nouveau : Ezus Trip",vo:"",sfx:"Froissement de papier",
-  d:()=>P.intro("Nouveau : Ezus Trip","Le carnet de voyage réinventé","Pour les agences de voyage, DMC et tour-opérateurs")},
- {a:2,b:5,type:'shot',plan:'Plan moyen',t:"Sur le bureau de l'agence, le carnet de voyage imprimé de la famille Martin : spirale, onglets, cartes",cam:"Push-in lent",osd:"",vo:"Pendant des années, le voyage tenait dans un carnet.",sfx:"Pages qu'on tourne",
-  d:()=>P.photo('carnet')+P.zoom(80,48,.8)+P.bug()+P.sub('Pendant des années, le voyage tenait dans un carnet.')},
- {a:5,b:7,type:'shot',plan:'Gros plan',t:"Un souffle traverse la pièce : les pages du carnet se soulèvent une à une",cam:"Plongée, léger ralenti",osd:"",vo:"Un beau carnet, préparé avec soin…",sfx:"Souffle, papier qui frémit",
-  d:()=>P.photo('ouvert')+P.bug()+P.sub('Un beau carnet, préparé avec soin…')},
- {a:7,b:10,type:'shot',plan:'Plan moyen · VFX',t:"L'agente lève les yeux, émerveillée : les pages s'envolent par la fenêtre ouverte",cam:"Travelling latéral",osd:"",vo:"…qui prend aujourd'hui son envol.",sfx:"Envol de papier, la musique décolle",
-  d:()=>P.photo('envol')+P.bug()+P.arrow('M14 60L40 60','Travelling latéral',6,54)+P.sub('…qui prend aujourd\'hui son envol.')},
+ {a:0,b:2,type:'card',plan:'Motion',t:"Ouverture resserrée : lockup Ezus Trip",cam:"Fixe, le logo glisse",osd:"New: Ezus Trip",vo:"",sfx:"Froissement de papier",
+  d:()=>P.intro("New: Ezus Trip","The travel booklet, reinvented","For travel agencies, DMCs and tour operators")},
+ {a:2,b:5,type:'shot',plan:'Plan moyen',t:"Sur le bureau de l'agence, le carnet de voyage imprimé de la famille Martin : spirale, onglets, cartes",cam:"Push-in lent",osd:"",vo:"For years, a trip fit inside a booklet.",sfx:"Pages qu'on tourne",
+  d:()=>P.photo('carnet')+P.zoom(80,48,.8)+P.bug()+P.sub('For years, a trip fit inside a booklet.')},
+ {a:5,b:7,type:'shot',plan:'Gros plan',t:"Un souffle traverse la pièce : les pages du carnet se soulèvent une à une",cam:"Plongée, léger ralenti",osd:"",vo:"A beautiful booklet, made with care…",sfx:"Souffle, papier qui frémit",
+  d:()=>P.photo('ouvert')+P.bug()+P.sub('A beautiful booklet, made with care…')},
+ {a:7,b:10,type:'shot',plan:'Plan moyen · VFX',t:"L'agente lève les yeux, émerveillée : les pages s'envolent par la fenêtre ouverte",cam:"Travelling latéral",osd:"",vo:"…that's now taking flight.",sfx:"Envol de papier, la musique décolle",
+  d:()=>P.photo('envol')+P.bug()+P.arrow('M14 60L40 60','Travelling latéral',6,54)+P.sub('…that\'s now taking flight.')},
  {a:10,b:12,type:'shot',plan:'Plan d\'ensemble',t:"Au-dessus des toits de tuiles, la nuée de pages se divise vers l'horizon",cam:"Drone qui monte et bascule",osd:"",vo:"",sfx:"Vent, cordes",
   d:()=>P.photo('toits')+P.bug()+P.arrow('M14 72L14 50','Drone',6,80)},
- {a:12,b:16,type:'shot',plan:'Plan moyen',t:"Machu Picchu à l'aube : une page se pose dans les mains de M. Martin et devient son téléphone, le carnet s'allume aux couleurs d'Escales Ocre",cam:"Fixe, la transformation au centre",osd:"À vos couleurs",vo:"Il se glisse dans leur poche, aux couleurs de votre agence.",sfx:"Le papier devient un son d'interface",
-  d:()=>P.photo('machu')+P.phoneB(132,44,50,'day')+P.ben('À vos couleurs')+P.bug()+P.sub('Il se glisse dans leur poche, aux couleurs de votre agence.')},
- {a:16,b:19,type:'shot',plan:'Plan rapproché',t:"Paris la nuit, sur le pont des Arts : une page devient la carte du quartier dans les mains d'une voyageuse",cam:"Caméra épaule",osd:"Chaque adresse, sur la carte",vo:"Chaque étape, chaque adresse,",sfx:"Ville la nuit",
-  d:()=>P.photo('paris')+P.phoneB(30,46,50,'map',{time:'21:07'})+P.ben('Chaque adresse, sur la carte')+P.bug()+P.sub('Chaque étape, chaque adresse,')},
- {a:19,b:22,type:'screen',plan:'Insert app',t:"Les pages se rangent dans l'app comme dans un classeur : vols, hôtels, billets, assurance",cam:"Push-in",osd:"Tous les documents, au même endroit",vo:"chaque document, au même endroit.",sfx:"Petits clics de papier",
-  d:()=>`<rect width="160" height="90" fill="${B.l}"/>`+P.page(36,30,-14,1,'VOL')+P.page(40,60,10,.9,'HÔTEL')+P.page(124,32,12,.95,'BILLETS')+P.handB(80,42,58,'docs',{sleeve:'#c0553f',skin:'#efc9a8'})+P.ben('Tous les documents, au même endroit')+P.bug()+P.sub('chaque document, au même endroit.')},
- {a:22,b:27,type:'screen',plan:'Split screen',t:"À gauche, l'agente décale le bus du J4 de 05:30 à 06:15 dans Ezus. À droite, le carnet de la famille Martin se met à jour en direct",cam:"Fixe, zooms doux sur l'horaire modifié",osd:"Toujours à jour",vo:"Un horaire change dans Ezus : leur carnet suit, en direct.",sfx:"Clic, puis notification côté voyageur",
-  d:()=>P.split()+P.ben('Toujours à jour')+P.bug()+P.sub('Un horaire change dans Ezus : leur carnet suit, en direct.')},
- {a:27,b:30,type:'shot',plan:'Plan moyen',t:"Au Machu Picchu, Mme Martin prend un selfie du couple et l'envoie à l'agence depuis l'app",cam:"Fixe, on voit le message partir",osd:"",vo:"Et parfois…",sfx:"Déclencheur, son d'envoi",
-  d:()=>P.photo('selfie')+P.phoneB(132,46,50,'chat',{k:1})+P.bug()+P.sub('Et parfois…')},
- {a:30,b:33,type:'shot',plan:'Plan moyen',t:"À l'agence, la notification arrive : la photo des Martin et leur « Merci pour tout ! ». L'agente sourit, émue",cam:"Travelling avant lent",osd:"Le voyage vous revient",vo:"…c'est le voyage qui vous revient.",sfx:"Notification, la musique s'ouvre",
-  d:()=>P.photo('agent')+P.notif(4,58,60,'Famille Martin · Escales Ocre','« Merci pour tout ! »',1)+P.ben('Le voyage vous revient')+P.bug()+P.sub('…c\'est le voyage qui vous revient.')},
- {a:33,b:37,type:'card',plan:'Motion',t:"Signature : phrase finale et appel à l'action « Demandez une démo »",cam:"Fixe, une dernière page se plie en avion",osd:"Le carnet de voyage a changé de poche. · Demandez une démo · ezus.io",vo:"Ezus Trip. Demandez votre démo sur ezus.io.",sfx:"Accord final",
-  d:()=>`<rect width="160" height="90" fill="${K.bg}"/>`+P.blobs(1)+P.lockup(80,20,1.05)+`<text x="80" y="39" text-anchor="middle" font-size="8.2" font-weight="800" ${FM} fill="${K.navy}">Le carnet de voyage</text><text x="80" y="48.5" text-anchor="middle" font-size="8.2" font-weight="800" ${FM} fill="${K.mag}">a changé de poche.</text><rect x="51" y="56" width="58" height="10" rx="5" fill="${K.mag}"/><text x="80" y="62.6" text-anchor="middle" font-size="4.2" font-weight="700" ${FM} fill="#fff">Demandez une démo</text><text x="80" y="73" text-anchor="middle" font-size="3.6" font-weight="700" ${FM} fill="${K.navy}">ezus.io</text>`}
+ {a:12,b:16,type:'shot',plan:'Plan moyen',t:"Machu Picchu à l'aube : une page se pose dans les mains de M. Martin et devient son téléphone, le carnet s'allume aux couleurs d'Escales Ocre",cam:"Fixe, la transformation au centre",osd:"In your colours",vo:"It slips into their pocket, in your agency's colours.",sfx:"Le papier devient un son d'interface",
+  d:()=>P.photo('machu')+P.phoneB(132,44,50,'day')+P.ben('In your colours')+P.bug()+P.sub('It slips into their pocket, in your agency\'s colours.')},
+ {a:16,b:19,type:'shot',plan:'Plan rapproché',t:"Paris la nuit, sur le pont des Arts : une page devient la carte du quartier dans les mains d'une voyageuse",cam:"Caméra épaule",osd:"Every address on the map",vo:"Every stop, every address,",sfx:"Ville la nuit",
+  d:()=>P.photo('paris')+P.phoneB(30,46,50,'map',{time:'21:07'})+P.ben('Every address on the map')+P.bug()+P.sub('Every stop, every address,')},
+ {a:19,b:22,type:'screen',plan:'Insert app',t:"Les pages se rangent dans l'app comme dans un classeur : vols, hôtels, billets, assurance",cam:"Push-in",osd:"All documents in one place",vo:"every document, in one place.",sfx:"Petits clics de papier",
+  d:()=>`<rect width="160" height="90" fill="${B.l}"/>`+P.page(36,30,-14,1,'VOL')+P.page(40,60,10,.9,'HÔTEL')+P.page(124,32,12,.95,'BILLETS')+P.handB(80,42,58,'docs',{sleeve:'#c0553f',skin:'#efc9a8'})+P.ben('All documents in one place')+P.bug()+P.sub('every document, in one place.')},
+ {a:22,b:27,type:'screen',plan:'Split screen',t:"À gauche, l'agente décale le bus du J4 de 05:30 à 06:15 dans Ezus. À droite, le carnet de la famille Martin se met à jour en direct",cam:"Fixe, zooms doux sur l'horaire modifié",osd:"Always up to date",vo:"A time changes in Ezus: their booklet follows, live.",sfx:"Clic, puis notification côté voyageur",
+  d:()=>P.split()+P.ben('Always up to date')+P.bug()+P.sub('A time changes in Ezus: their booklet follows, live.')},
+ {a:27,b:30,type:'shot',plan:'Plan moyen',t:"Au Machu Picchu, Mme Martin prend un selfie du couple et l'envoie à l'agence depuis l'app",cam:"Fixe, on voit le message partir",osd:"",vo:"And sometimes…",sfx:"Déclencheur, son d'envoi",
+  d:()=>P.photo('selfie')+P.phoneB(132,46,50,'chat',{k:1})+P.bug()+P.sub('And sometimes…')},
+ {a:30,b:33,type:'shot',plan:'Plan moyen',t:"À l'agence, la notification arrive : la photo des Martin et leur « Merci pour tout ! ». L'agente sourit, émue",cam:"Travelling avant lent",osd:"The trip comes back to you",vo:"…the trip comes back to you.",sfx:"Notification, la musique s'ouvre",
+  d:()=>P.photo('agent')+P.notif(4,58,60,'Famille Martin · Escales Ocre','« Merci pour tout ! »',1)+P.ben('The trip comes back to you')+P.bug()+P.sub('…the trip comes back to you.')},
+ {a:33,b:37,type:'card',plan:'Motion',t:"Signature : phrase finale et appel à l'action « Book a demo »",cam:"Fixe, une dernière page se plie en avion",osd:"The travel booklet has found a new pocket. · Book a demo · ezus.io",vo:"Ezus Trip. Book your demo at ezus.io.",sfx:"Accord final",
+  d:()=>`<rect width="160" height="90" fill="${K.bg}"/>`+P.blobs(1)+P.lockup(80,20,1.05)+`<text x="80" y="39" text-anchor="middle" font-size="8.2" font-weight="800" ${FM} fill="${K.navy}">The travel booklet</text><text x="80" y="48.5" text-anchor="middle" font-size="8.2" font-weight="800" ${FM} fill="${K.mag}">has found a new pocket.</text><rect x="51" y="56" width="58" height="10" rx="5" fill="${K.mag}"/><text x="80" y="62.6" text-anchor="middle" font-size="4.2" font-weight="700" ${FM} fill="#fff">Book a demo</text><text x="80" y="73" text-anchor="middle" font-size="3.6" font-weight="700" ${FM} fill="${K.navy}">ezus.io</text>`}
 ];
 const FIX = [
  ["01","Fin du film","Remplacer l'agente calée dans son fauteuil par la fin de la piste 03.","Le film se termine sur le selfie des Martin au Machu Picchu, envoyé depuis l'app, puis sur la notification « Merci pour tout ! » qui arrive à l'agence.","Plans 10 et 11 · 0:27"],
  ["02","« Toujours à jour »","Le montrer au lieu de l'écrire.","Un split screen : l'agente décale le bus du jour 4 dans Ezus, le carnet de la famille Martin se met à jour en direct, avec une notification.","Plan 9 · 0:22"],
  ["03","Arrivée de l'app","Vers 12 s au lieu de 18 s.","Intro réduite à 2 s, vol des pages resserré en trois plans courts : l'app s'allume dans la main de M. Martin à 0:12.","Plan 6 · 0:12"],
- ["04","Voix off","Retirer « parfois oublié à l'hôtel » et « il ne se perd plus ».","Les deux phrases sont supprimées. Le carnet papier est célébré (« un beau carnet, préparé avec soin ») avant de prendre son envol : un clin d'œil, jamais une critique.","Plans 2 à 4"],
+ ["04","Voix off","Retirer « parfois oublié à l'hôtel » et « il ne se perd plus ».","Les deux phrases sont supprimées. Le carnet papier est célébré (« A beautiful booklet, made with care ») avant de prendre son envol : un clin d'œil, jamais une critique.","Plans 2 à 4"],
  ["05","« À vos couleurs »","Une agence fictive à la place de « Votre agence ».","Escales Ocre, agence indépendante inventée pour le film : son logo, ses couleurs terre cuite et olive, sur tous les écrans de l'app.","Plans 6 à 10"],
- ["06","Signature","Un appel à l'action plus clair que l'URL.","Bouton « Demandez une démo » au-dessus de ezus.io, repris par la voix off : « Demandez votre démo sur ezus.io ».","Plan 12 · 0:33"]
+ ["06","Signature","Un appel à l'action plus clair que l'URL.","Bouton « Book a demo » au-dessus de ezus.io, repris par la voix off : « Book your demo at ezus.io ».","Plan 12 · 0:33"]
 ];
 const ACTS = [["0 à 12 s · Hier","Un beau carnet qui s'envole","Le carnet imprimé, préparé avec soin, prend son envol par la fenêtre de l'agence."],["12 à 27 s · Aujourd'hui","Dans leur poche, toujours à jour","Le carnet devient l'app, aux couleurs de l'agence : étapes, adresses, documents, et un horaire mis à jour en direct."],["27 à 37 s · Le retour","Le voyage revient à l'agence","Un selfie et un « Merci pour tout ! » arrivent à l'agence. Signature et appel à la démo."]];
 
